@@ -25,3 +25,5 @@
 * Hackathons
 * Competition to quickly build a react app to a spec
 * Create create-react-app from scratch
+
+### Participation - 14 + XC
