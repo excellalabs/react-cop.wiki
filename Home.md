@@ -4,3 +4,5 @@ Welcome to the react-cop wiki!
 * Activity based learning
 * Minimal hw
 * Use slack
+
+[[Activities Topics |Activities-and-Topics ]]
