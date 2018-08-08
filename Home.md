@@ -8,3 +8,5 @@ Welcome to the react-cop wiki!
 # Get togethers
 * [[Kickoff - Activities/Topics 7/18/2018 | Activities-and-Topics ]]
 * [[E2E Testing Lab 7/25/2018 | E2E-Testing-Lab-July-25,-2018 ]]
+* [[New React 16 Features 8/8/2018 | New-React-16-features-August-8,-2018 ]]
+
