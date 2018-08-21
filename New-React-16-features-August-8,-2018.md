@@ -27,4 +27,7 @@ To gain an understanding of new features available in React V16 and look for opp
 - Similar to the Redux pattern (and designed by the same person, Dan Abramov) but allows for multiple stores of state (instead of the singular store in Redux)
 - For updating state, functions can be passed as values via Context as well
 
+### Portals (Jen / Cameron)
+- https://reactjs.org/docs/portals.html
+
 ### Participation - 12
