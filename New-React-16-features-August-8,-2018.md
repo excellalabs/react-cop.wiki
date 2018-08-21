@@ -20,7 +20,7 @@ To gain an understanding of new features available in React V16 and look for opp
 - For example, if you don't need to do DOM manipulation on a piece of functionality, you can still create a React component by returning a fragment
 - This can simplify/clean up your DOM tree by eliminating unnecessary nodes created for the sake of being able to render a component
 
-### Context API
+### Context API (Alex, Josh D., Andy)
 - React 16.3 introduced the first official Context API for React
 - It allows for data to be passed around a React application without have to "drill down" (pass via props multiple levels down through other components that don't need it)
 - Instead, related state can be kept in one place and shared with other components with `Provider` and `Consumer` components
