@@ -9,7 +9,7 @@ To gain an understanding of new features available in React V16 and look for opp
 - It's good that they're being deprecated because our implementation is an anti-pattern. `componentWillMount` fires before the render, but is asynchronous. Rather than racing and hoping that `componentWillMount` will finish before you need it, the initial `render` should include good default state that permits a complete render, and then `componentDidMount` can get the updates to state and trigger a new render.
 - SAVE Mod utilizes `componentWillReceiveProps` in one place and can refactor that use case for the new `getDerivedStateFromProps` which modifies state before rendering using the newly received set of props. https://reactjs.org/docs/react-component.html#static-getderivedstatefromprops
 
-### Error Boundaries (Josh C.)
+### Error Boundaries (Josh C., Dan, Riley)
 - It completely unmounts when there’s an error
 - Better stack traces for errors
 - Have to decide how granular to be. Not too much and not too little
