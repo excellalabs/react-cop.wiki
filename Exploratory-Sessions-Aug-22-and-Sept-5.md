@@ -12,7 +12,7 @@ Spend time researching topics and coming up with activities for future sessions 
 * Glenn - Mobx vs Redux
 * Topher - HOC and Storybook
 * Riley - Compare React to other JS Libraries/Frameworks
-* Alex - Materialize vs Bootstrap libraries
+* Alex - Material vs Bootstrap libraries
 * Bryce - Code Splitting
 
 ### Participation 8 (SAVE GO LIVE) and 11
