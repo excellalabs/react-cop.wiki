@@ -2,17 +2,17 @@
 Spend time researching topics and coming up with activities for future sessions with the intention of reducing work needed outside of work.
 
 ### Topics
-* Joe - GraphQL
-* Drew - React Native
-* Josh - PrettierJS
-* Dane - Test Stack (react-test-renderer, jest, snapshots, enzyme)
-* Andy - React CSS Modules
+* Joe - GraphQL - 10%
+* Drew - React Native - 85%
+* Josh - PrettierJS - 100%
+* Dane - Test Stack (react-test-renderer, jest, snapshots, enzyme) - 50% needs more time
+* Andy - React CSS Modules - 40%
 * Cameron - React without Redux
-* Nick - HTML 5 games in React
-* Glenn - Mobx vs Redux
-* Topher - HOC and Storybook
-* Riley - Compare React to other JS Libraries/Frameworks
-* Alex - Material vs Bootstrap libraries
-* Bryce - Code Splitting
+* Nick - HTML 5 games in React - 50%
+* Glenn - Mobx vs Redux - 33%
+* Topher - HOC and Storybook - 33% Willing to do work outside of sessions
+* Riley - Compare React to other JS Libraries/Frameworks - 50% Willing to do work outside of sessions
+* Alex - Material vs Bootstrap libraries - 15% Needs more time
+* Bryce - Code Splitting - 50%
 
 ### Participation 8 (SAVE GO LIVE) and 11
