@@ -1,1 +1,3 @@
-## Participation
+## Purpose
+
+### Participation
