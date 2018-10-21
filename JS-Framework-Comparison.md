@@ -1,5 +1,5 @@
 ## Javascript Framework Comparison
-[Presentation](files/JavascriptFrameworks.pptx "Framework Comparison")
+[JS Framework Comparison](https://github.com/excellaco/react-cop/blob/master/files/JavascriptFrameworks.pptx)
 
 Summary of meeting:
 
