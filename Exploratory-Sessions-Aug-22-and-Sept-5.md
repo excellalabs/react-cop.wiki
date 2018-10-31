@@ -14,7 +14,6 @@ Spend time researching topics and coming up with activities for future sessions 
 * Riley - Compare React to other JS Libraries/Frameworks - 50% Willing to do work outside of sessions
 * Alex - Material vs Bootstrap libraries - 15% Needs more time
 * Bryce - Code Splitting - 50%
-* Hugh - Expo - 0%
 * Andrew - React with Websockets - 0%
 
 ### Participation 8 (SAVE GO LIVE) and 11
