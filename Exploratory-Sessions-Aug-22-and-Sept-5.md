@@ -2,7 +2,7 @@
 Spend time researching topics and coming up with activities for future sessions with the intention of reducing work needed outside of work.
 
 ### Topics
-* Joe - GraphQL - 10%
+* Joe/Hugh - GraphQL - 10%
 * Drew - React Native - 85%
 * Josh - PrettierJS - 100%
 * Dane/Dan - Test Stack (react-test-renderer, jest, snapshots, enzyme) - 50% needs more time
