@@ -15,5 +15,6 @@ Spend time researching topics and coming up with activities for future sessions 
 * Alex - Material vs Bootstrap libraries - 15% Needs more time
 * Bryce - Code Splitting - 50%
 * Hugh - Expo - 0%
+* Andrew - React with Websockets
 
 ### Participation 8 (SAVE GO LIVE) and 11
