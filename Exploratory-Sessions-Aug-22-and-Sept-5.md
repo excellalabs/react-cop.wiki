@@ -17,3 +17,4 @@ Spend time researching topics and coming up with activities for future sessions 
 * Andrew - React with Websockets - 0%
 
 ### Participation 8 (SAVE GO LIVE) and 11
+### 10/31 - 10 
