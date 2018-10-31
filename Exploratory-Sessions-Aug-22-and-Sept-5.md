@@ -5,7 +5,7 @@ Spend time researching topics and coming up with activities for future sessions 
 * Joe - GraphQL - 10%
 * Drew - React Native - 85%
 * Josh - PrettierJS - 100%
-* Dane - Test Stack (react-test-renderer, jest, snapshots, enzyme) - 50% needs more time
+* Dane/Dan - Test Stack (react-test-renderer, jest, snapshots, enzyme) - 50% needs more time
 * Andy - React CSS Modules - 40%
 * Cameron - React without Redux
 * Nick - HTML 5 games in React - 50%
