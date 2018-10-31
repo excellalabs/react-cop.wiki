@@ -5,9 +5,9 @@ Spend time researching topics and coming up with activities for future sessions 
 * Joe/Hugh - GraphQL - 10%
 * Drew - React Native - 85%
 * Josh - PrettierJS - 100%
-* Dane/Dan - Test Stack (react-test-renderer, jest, snapshots, enzyme) - 50% needs more time
-* Andy - React CSS Modules - 40%
-* Cameron - React without Redux
+* Dane/Dan - Test Stack (react-test-renderer, jest, snapshots, enzyme) - 40% needs more time
+* Andy - React CSS Modules - 70%
+* Cameron - React without Redux - 20%
 * Nick - HTML 5 games in React - 50%
 * Glenn - Mobx vs Redux - 33%
 * Topher - HOC and Storybook - 33% Willing to do work outside of sessions
@@ -16,6 +16,7 @@ Spend time researching topics and coming up with activities for future sessions 
 * Alex - Material vs Bootstrap libraries - 40% 
 * Bryce - Code Splitting - 50%
 * Andrew - React with Websockets - 0%
+* Taylor - How the virtual dom works and if it's more efficient - 15%
 
 ### Participation 8 (SAVE GO LIVE) and 11
 ### 10/31 - 10 
