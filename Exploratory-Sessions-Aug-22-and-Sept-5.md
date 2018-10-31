@@ -12,6 +12,7 @@ Spend time researching topics and coming up with activities for future sessions 
 * Glenn - Mobx vs Redux - 33%
 * Topher - HOC and Storybook - 33% Willing to do work outside of sessions
 * Riley - Compare React to other JS Libraries/Frameworks - 50% Willing to do work outside of sessions
+* Riley 2 - Comparing SAVE and EVE-MOD 
 * Alex - Material vs Bootstrap libraries - 15% Needs more time
 * Bryce - Code Splitting - 50%
 * Andrew - React with Websockets - 0%
