@@ -12,4 +12,5 @@ Welcome to the react-cop wiki!
 * [[Exploratory Sessions 8/22/2018 and 9/5/2018 | Exploratory-Sessions-Aug-22-and-Sept-5 ]]
 * [[React Native 9/19/2018 |React-Native-9-19-2018]]
 * [[JS Framework Comparison |JS-Framework-Comparison]]
+* [[Context Overview and Lab | Context-Overview-and-Lab---October-17,-2018 ]]
 
