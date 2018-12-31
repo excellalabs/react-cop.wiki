@@ -13,4 +13,5 @@ Welcome to the react-cop wiki!
 * [[React Native 9/19/2018 |React-Native-9-19-2018]]
 * [[JS Framework Comparison |JS-Framework-Comparison]]
 * [[Context Overview and Lab | Context-Overview-and-Lab---October-17,-2018 ]]
+* [[Hooks Presentation | Context-Overview-and-Lab---November-27,-2018 ]]
 
