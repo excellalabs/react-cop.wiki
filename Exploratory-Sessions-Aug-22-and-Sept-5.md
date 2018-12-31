@@ -20,3 +20,4 @@ Spend time researching topics and coming up with activities for future sessions 
 
 ### Participation 8 (SAVE GO LIVE) and 11
 ### 10/31 - 10 
+### 12/12 - 16
