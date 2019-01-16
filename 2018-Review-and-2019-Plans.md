@@ -61,4 +61,6 @@
 - Error logging (http and js error)
 - state logging
 - heatmap
-- easily persisted
+- easily 
+
+Attendance: 10
