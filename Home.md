@@ -1,11 +1,15 @@
 Welcome to the react-cop wiki!
 
-# CoP Norms
+## CoP Norms
 * Activity based learning
 * Minimal hw
 * Use slack
 
-# Get togethers
+# 2019
+## Topics
+* [[2018 Review And Plans For 2019 1/16/2019 | 2018-Review-and-2019-Plans]]
+# 2018
+## Get togethers
 * [[Kickoff - Activities/Topics 7/18/2018 | Activities-and-Topics ]]
 * [[E2E Testing Lab 7/25/2018 | E2E-Testing-Lab-July-25,-2018 ]]
 * [[New React 16 Features 8/8/2018 | New-React-16-features-August-8,-2018 ]]
