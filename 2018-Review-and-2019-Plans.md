@@ -1,30 +1,64 @@
 Slides: (Will attach here later)
 
-Topic Ideas (Ordered by most votes and then random):
+# Topic Ideas (In no specific order besides vote count):
 
-6
+### 6 Votes
 * Form Validations
 
-4
+### 4 Votes
 * Logging
 * Typescript/Flow
 
-3
+### 3 Votes
 * Accessibility libraries and tooling
 * State Management
 
-2
+### 2 Votes
 * Performance Optimization
 * Open API Integration
 
-1
+### 1 Votes
 * Functional vs class components and when to use them
 * CSS Stling
 * Component level testing (snapshot testing)
 * Deploying React Apps
 * Security Concerns
 
-0
+### 0 Votes
 * Authentication
 * HOC design
 * Dockerizing React Apps
+
+# Criteria
+## Validations
+### Must haves
+- Criteria reuse
+- Flexible/customizable
+- Conditional validations
+- Composable
+- 508 Compliant
+
+### Nice to haves
+- Instant feedback
+- Easy to style
+- Integration w/ state management
+- File upload
+- Documentation
+- User base
+
+## Typescript/Flow
+- Why?/Value added
+- appropriateness
+- conversion/migration effort
+- learning curve
+- documentation
+- pain points
+- non-trivial issues/errors
+
+## Logging
+- Searchable
+- Filtering
+- Error logging (http and js error)
+- state logging
+- heatmap
+- easily persisted
