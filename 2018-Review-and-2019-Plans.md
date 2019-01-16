@@ -1,4 +1,4 @@
-Slides: (Will attach here later)
+[Slides](https://github.com/excellaco/react-cop/blob/master/files/React%20CoP%202019.pptx)
 
 # Topic Ideas (In no specific order besides vote count):
 
