@@ -5,6 +5,9 @@ Welcome to the react-cop wiki!
 * Minimal hw
 * Use slack
 
+# Community Suggestions
+* [[Validations Proposal | Validations-Proposal]]
+
 # 2019
 ## Topics
 * [[2018 Review And Plans For 2019 1/16/2019 | 2018-Review-and-2019-Plans]]
