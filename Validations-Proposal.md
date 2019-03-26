@@ -24,17 +24,20 @@ Below you'll find the React Community of Practice's first official suggestion to
 
 ## Summary of results
 ### Formik
-Based on our criteria, Formik resulted in our top choice. If you're starting a new form, we decided this was the best choice from the options we researched. Formik stood out because its integration with Yup allowed us to handle various and complicated validations while easily displaying validation errors. It also already had built-in functionality to handle form logic such as onChange, onBlur, touched, dirty, and more. Also, you can add Formik to your application incrementally making it easier to integrate with. On top of all of this, it has a large user base with strong documentation making it easy to find various implementation questions. 
+Based on our criteria, Formik resulted in our top choice. If you're starting a new form, we decided this was the best choice from the options we researched. Formik stood out because its integration with Yup allowed us to handle various and complicated validations while easily displaying validation errors. It also already had built-in functionality to handle form logic such as onChange, onBlur, touched, dirty, and more. Also, you can add Formik to your application incrementally making it easier to integrate with. On top of all of this, it has a large user base with strong documentation making it easy to find various implementation questions. Something to keep in mind when using Formik is that it's not a validation library. It involves writing forms slightly different using the package's components.
 [Formik Notes](#formik-notes)
 
 ### Calidation
+Calidation also scored highly against our criteria. The main reasons it scored lower than Formik were a weaker user base, instant feedback logic had to be written separately, and there was no default error display. Otherwise, it covered our validation needs and would serve as a great 2nd option if your team didn't like how Formik does its form implementation with its own components
+[Calidation Notes](#calidation-notes)
 
 ### Redux Forms
 
 ### Custom Validations
+You have to hand roll everything with the option. This might be great for a quick and simple prototype, but otherwise, you're rewriting logic that lots of other libraries have already done for you
 
+## Notes
 #### Formik Notes
-
 - Criteria reuse – 10
   - reusable methods and event handlers 
   - use Yup validation schemas or customized validation functions anywhere
@@ -65,4 +68,18 @@ Based on our criteria, Formik resulted in our top choice. If you're starting a n
   - https://hackernoon.com/painless-react-forms-with-formik-e61b70473c60
   - https://mead.io/formik/?utm_source=github&utm_campaign=formikrepo
 
+#### Calidation Notes
+Must haves
+- Criteria reuse :white_check_mark: Pass in a config object -- matches on <input name />
+- Flexible/customizable :white_check_mark: Basic validations provided, but majority of use is custom validations
+- Conditional validations :white_check_mark: <Form> element has all fields available, add validateIf to the field config
+- Composable :white_check_mark: just add as many as you want to the config
+- 508 Compliant :white_check_mark: errors are returned as strings
 
+Nice to haves
+- Instant feedback :neutral_face: probably have to use onChange but like...I assume it would work
+- Easy to style :white_check_mark: All styling up to developer
+- Integration w/ state management :neutral_face: not built in, but easy to implement
+- File upload :neutral_face: nothing in the docs
+- Documentation :white_check_mark:
+- User base :neutral_face: 215 stars
