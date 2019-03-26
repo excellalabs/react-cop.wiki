@@ -4,8 +4,12 @@ Below you'll find the React Community of Practice's first official suggestion to
 - [Summary of Results](#summary-of-results)
   - [Top General Suggestion: Formik](#formik)
   - [Second General Suggestion: Calidation](#calidation)
-  - [Redux Suggestion: Redux Forms](#redux-forms)
+  - [Redux Suggestion: Redux Forms](#reduxforms)
   - [Prototyping Suggestion: Custom Validations](#custom-validations)
+- [Notes](#notes)
+  - [Formik](#formik-notes)
+  - [Calidation Notes](#calidation-notes)
+  - [ReduxForms Notes](#reduxforms-notes)
 ## Criteria
 ### Must haves
 - Criteria reuse
@@ -31,7 +35,11 @@ Based on our criteria, Formik resulted in our top choice. If you're starting a n
 Calidation also scored highly against our criteria. The main reasons it scored lower than Formik were a weaker user base, instant feedback logic had to be written separately, and there was no default error display. Otherwise, it covered our validation needs and would serve as a great 2nd option if your team didn't like how Formik does its form implementation with its own components
 [Calidation Notes](#calidation-notes)
 
-### Redux Forms
+### ReduxForms
+Redux also did well against most of our criteria except file upload validations. If you're already using redux to store your form data then this could be a good option for you. Based on our research most form state doesn't need to go into redux, so this shouldn't be the first option you go to. Only if you decide redux is really needed or you are already too dependent on redux should you go with ReduxForms. 
+https://redux.js.org/faq/organizing-state#should-i-put-form-state-or-other-ui-state-in-my-store
+
+[ReduxForms Notes](#reduxforms-notes)
 
 ### Custom Validations
 You have to hand roll everything with the option. This might be great for a quick and simple prototype, but otherwise, you're rewriting logic that lots of other libraries have already done for you
@@ -83,3 +91,38 @@ Nice to haves
 - File upload :neutral_face: nothing in the docs
 - Documentation :white_check_mark:
 - User base :neutral_face: 215 stars
+
+
+### ReduxForms Notes
+https://redux-form.com/7.0.3/docs/gettingstarted.md/
+
+Must haves
+Criteria reuse - 9
+- Single validations applied to multiple fields
+- Reuse field level validations across different forms
+Flexible/customizable - 8 -
+Conditional validations - 10
+the parameters to the validation function are:
+value - The current value of the field
+allValues - The values of the entire form
+props - Any props passed to the form
+Composable - 10
+- Component Prop example:
+  - validate​={[​required​,​ maxLength15​,​ minLength2​]} 508 Compliant - N/A
+- Renders whatever JSX you provide to the Validation Field component
+Nice to haves
+Instant feedback - yes
+Easy to style - 8
+Integration w/ state management - 10 (it’s redux)
+File upload - 4
+- https://github.com/erikras/redux-form/issues/71
+- “It's important to note that `<input type="file" />` Doesn't support the
+setting of values, so if you want to bind the values back to something you'll
+need to write a custom "selected files" component.”
+- “You need to do some parsing of the event before calling
+`fields.yourField.handleChange()`. Something like this:”
+Documentation - 8
+User base - 8
+  
+Miscellaneous:
+Warnings are errors that do not mark a form as invalid, allowing for two tiers of severity for errors.
