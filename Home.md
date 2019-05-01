@@ -6,6 +6,7 @@ Welcome to the react-cop wiki!
 * Use slack
 
 # Community Suggestions
+* [[ QraphQL Proposal (In Progress) | GraphQL]]
 * [[Typescript Proposal | TypeScript-Flow-Other]]
 * [[Validations Proposal | Validations-Proposal]]
 
