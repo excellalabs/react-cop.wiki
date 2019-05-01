@@ -6,6 +6,7 @@ Welcome to the react-cop wiki!
 * Use slack
 
 # Community Suggestions
+* [[Typescript Proposal | TypeScript-Flow-Other]]
 * [[Validations Proposal | Validations-Proposal]]
 
 # 2019
