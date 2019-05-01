@@ -1,6 +1,5 @@
-Summary of results
-Scenarios
-# New app
+# Suggestion Results
+## New app
 We suggest starting out a new project using Typescript because of the following reasons:
 - Reduces bugs
 - Faster feedback loop
@@ -8,15 +7,16 @@ We suggest starting out a new project using Typescript because of the following 
 - Small learning curve
 - Good support and documentation
 
-# Existing app
+## Existing app
 - Easy to migrate file by file
 - Good tech debt to take on
 - Makes transitioning to another team better/easier
 
-# General reasons
+## General reasons
 - good for junior devs starting out
 - Makes code review easier
 
+# Notes
 Reasons not to use Flow/PropTypes options
 - PropTypes doesn't give you immediate feedback
 - Flow has limited support and difficult to setup
