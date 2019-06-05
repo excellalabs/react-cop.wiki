@@ -7,9 +7,9 @@ Welcome to the react-cop wiki!
 
 # Community Suggestions
 * [[ Progressive Web Apps | Progressive-Web-Apps]]
-* [[ QraphQL Proposal | GraphQL]]
-* [[Typescript Proposal | TypeScript-Flow-Other]]
-* [[Validations Proposal | Validations-Proposal]]
+* [[ QraphQL | GraphQL]]
+* [[Typescript | TypeScript-Flow-Other]]
+* [[Validations | Validations-Proposal]]
 
 # 2019
 ## Topics
