@@ -35,3 +35,20 @@
   - Only re-renders components listening to the parts of state that get changed
 
 
+## MobX
+- Can logically separate stores and keep denormalized data
+- Data is stored via observable, can automatically track changes to data by listening to observable instead of tracking manually
+- States are mutable, can be overwritten (also possible source of pain)
+- When to use Redux/State Management tools:
+- When you want event-driven stage change, calls with asynchronous behavior, redux helps you see and control the order in which state changes can apply.
+- When you have no idea what your end state looks like. Makes you more flexible to change.
+- If you have a clear idea of how your app is going to look, local state should be fine.
+- Without a state management tool, if state is shared by far away components, the state will have to be lifted up to the nearest parent component and to the next until it gets to an ancestor that is common to both components that need the state and then it is passed down.
+- Now with context and hooks, state management tools aren’t as needed. It’s just on you to enforce immutable state change.
+
+- Redux always have one large store in which all the states are stored. MobX typically has more than one store. As a result in MobX you can logically separate your stores.
+- Also, in Redux the data is usually normalised. In MobX, you can keep an denormalised data.
+- General consensus seems to be:
+  - Less complex -> go with MobX
+  - More complex -> go with Redux
+
