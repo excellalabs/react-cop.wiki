@@ -6,6 +6,7 @@ Welcome to the react-cop wiki!
 * Use slack
 
 # Community Suggestions
+* [[State Management Comparison | State Management Comparison]]
 * [[ Progressive Web Apps | Progressive-Web-Apps]]
 * [[ QraphQL | GraphQL]]
 * [[Typescript | TypeScript-Flow-Other]]
@@ -14,7 +15,6 @@ Welcome to the react-cop wiki!
 # 2019
 ## Topics
 * [[2018 Review And Plans For 2019 1/16/2019 | 2018-Review-and-2019-Plans]]
-* [[State Management Comparison | State Management Comparison]]
 # 2018
 ## Get togethers
 * [[Kickoff - Activities/Topics 7/18/2018 | Activities-and-Topics ]]
