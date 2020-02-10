@@ -8,7 +8,7 @@ Welcome to the react-cop wiki!
 # Community Suggestions
 * [[State Management Comparison | State Management Comparison]]
 * [[ Progressive Web Apps | Progressive-Web-Apps]]
-* [[ QraphQL | GraphQL]]
+* [[ GraphQL | GraphQL]]
 * [[Typescript | TypeScript-Flow-Other]]
 * [[Validations | Validations-Proposal]]
 
